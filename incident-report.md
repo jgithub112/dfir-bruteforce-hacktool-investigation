@@ -30,7 +30,6 @@ Assessment and limitations
 Confirmed: Defender detected the BruteForce hacktool; keygen.exe was present and executed under the administrator account; the process tree showed cmd.exe and conhost.exe child processes; the device was marked High risk.
 Not established from the screenshots: successful credential compromise, successful password cracking, persistence, data theft, the full scope of network activity, or the identity of the person who introduced the file.
 The Defender Deep Analysis screenshot reported no behaviors, dropped files, or network communications in that analysis result. This is limited to the submitted sample analysis and does not prove that no activity occurred on the endpoint.
-Remediation is unconfirmed. The alert remained New / Detected in the screenshots. No screenshot provided here proves quarantine, removal, blocking, or successful containment. Verify in Action center before recording the endpoint as remediated.
 
 Recommended next actions
 1.	Verify the action outcome in Microsoft Defender Action center (History): quarantine, remove, block, success, or failure.
