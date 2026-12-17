@@ -1,12 +1,17 @@
+# DFIR Case Study: BruteForce HackTool Investigation
+
 ## 1. Project Overview
 
 This project documents a Digital Forensics and Incident Response (DFIR) investigation involving a malware detection on a Windows 10 endpoint monitored by Microsoft Defender.
+
 The investigation focuses on a suspicious executable named `keygen.exe`, detected as:
 
 **HackTool:Win32/BruteForce!AMTB**
 
 The executable was found in the administrator user's Videos directory on the endpoint identified as `MTS-ContractorPC1`.
+
 The investigation aims to validate the security alert, examine the suspicious executable, reconstruct its process execution chain, review available threat intelligence, and assess potential security implications.
+
 This case study demonstrates practical SOC investigation techniques, endpoint threat analysis, evidence correlation, and incident response documentation.
 
 ## 2. Case Information
@@ -28,6 +33,7 @@ This case study demonstrates practical SOC investigation techniques, endpoint th
 ## 3. Investigation Objectives
 
 The investigation aims to:
+
 - Validate the Microsoft Defender malware detection.
 - Examine the suspicious executable and its file characteristics.
 - Reconstruct the process execution chain.
@@ -39,6 +45,7 @@ The investigation aims to:
 ## 4. Incident Timeline
 
 The following timeline was reconstructed from the available Microsoft Defender screenshots.
+
 | Date and Time | Event |
 |---|---|
 | November 9, 2026 – 11:14:45 PM | File creation recorded |
@@ -205,31 +212,7 @@ Microsoft Defender Alert
           v
      Incident Closure
 ```
-
-## 11. Repository Structure
-
-```text
-dfir-bruteforce-hacktool-investigation/
-│
-├── README.md
-│
-├── reports/
-│   └── incident-report.md
-│
-├── evidence/
-│   ├── defender-alert/
-│   ├── process-tree/
-│   ├── file-analysis/
-│   └── virustotal/
-│
-└── documentation/
-    ├── investigation-timeline.md
-    └── remediation-checklist.md
-```
-
-Evidence folders should contain sanitized screenshots and investigation artifacts only. Do not upload confidential organizational information, personal data, credentials, or actual malware samples.
-
-## 12. Investigation Status
+## 11. Investigation Status
 
 **Status: Investigation in Progress**
 
@@ -245,7 +228,7 @@ Further investigation is required to:
 
 The investigation will be considered complete once the outstanding evidence reviews and response verification activities have been documented.
 
-## 13. Learning Outcomes
+## 12. Learning Outcomes
 
 This investigation demonstrates practical experience in:
 
@@ -257,10 +240,12 @@ This investigation demonstrates practical experience in:
 - Incident response recommendations.
 - DFIR documentation and reporting.
 
-## 14. Disclaimer
+## 13. Disclaimer
 
 This case study is intended for educational and professional portfolio purposes.
+
 Findings are based on the available Microsoft Defender screenshots and associated investigation evidence. The presence of a malware detection does not automatically establish a successful system compromise.
+
 All conclusions are limited to the evidence reviewed, and unverified findings are explicitly identified.
 
 ---
